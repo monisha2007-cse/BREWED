@@ -1,0 +1,399 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#2B1712">
+    <title>BREWED — Coffee, Crafted Slowly</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">BREWED<span>.</span></a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#story">Our Story</a>
+                <a href="#menu">Menu</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#visit">Visit Us</a>
+            </nav>
+
+            <a href="#menu" class="nav-button">Explore Menu ↗</a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-image"></div>
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <p class="hero-tag">A LITTLE PAUSE. A LOT OF FLAVOUR.</p>
+
+            <h1>Life begins<br>after <em>coffee.</em></h1>
+
+            <p class="hero-description">
+                Thoughtfully sourced beans. Beautifully crafted coffee.
+                A place to slow down and savour every moment.
+            </p>
+
+            <a href="#menu" class="hero-button">
+                Discover our coffee <span>↗</span>
+            </a>
+        </div>
+
+        <div class="hero-bottom-text">
+            <span>EST. WITH LOVE & COFFEE</span>
+            <span>CHENNAI · INDIA</span>
+        </div>
+
+        <div class="hero-scroll">SCROLL TO EXPLORE ↓</div>
+    </section>
+
+
+    <!-- BRAND STORY -->
+    <section class="story-section section-padding" id="story">
+        <div class="story-heading">
+            <p class="section-tag">01 — OUR STORY</p>
+            <h2>More than coffee.<br><em>A feeling.</em></h2>
+        </div>
+
+        <div class="story-layout">
+            <div class="story-image">
+                <img
+                    src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1000&q=85"
+                    alt="Warm and inviting coffee shop interior"
+                >
+                <span class="image-caption">A space made for slow mornings.</span>
+            </div>
+
+            <div class="story-content">
+                <p class="story-small">THE BREWED PHILOSOPHY</p>
+
+                <h3>Good coffee.<br>Good company.<br><em>Good moments.</em></h3>
+
+                <p>
+                    We believe coffee is never just a drink. It is the quiet
+                    start to a busy morning, a conversation between friends,
+                    and a little moment that belongs only to you.
+                </p>
+
+                <p>
+                    At BREWED, every cup begins with carefully selected beans,
+                    thoughtful preparation and a passion for creating
+                    something worth coming back for.
+                </p>
+
+                <a href="#menu" class="text-link">Explore our menu ↗</a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- CRAFT SECTION -->
+    <section class="craft-section">
+        <div class="craft-image">
+            <img
+                src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=85"
+                alt="Barista preparing freshly brewed coffee"
+            >
+            <div class="craft-image-text">CRAFTED WITH INTENTION.</div>
+        </div>
+
+        <div class="craft-content">
+            <p class="section-tag">02 — THE ART OF BREWING</p>
+
+            <h2>Every cup has<br>its own <em>story.</em></h2>
+
+            <p>
+                From the first crack of freshly ground beans to the final
+                silky pour, we take our time with every detail. Because
+                extraordinary coffee is never rushed.
+            </p>
+
+            <div class="craft-points">
+                <div>
+                    <span>01</span>
+                    <p>Carefully selected beans</p>
+                </div>
+                <div>
+                    <span>02</span>
+                    <p>Thoughtfully crafted recipes</p>
+                </div>
+                <div>
+                    <span>03</span>
+                    <p>Made fresh, every single time</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- MENU -->
+    <section class="menu-section section-padding" id="menu">
+        <div class="menu-heading">
+            <div>
+                <p class="section-tag">03 — OUR MENU</p>
+                <h2>Find your <em>favourite.</em></h2>
+            </div>
+
+            <p>
+                From bold espresso to creamy favourites,
+                there's a little something for every coffee mood.
+            </p>
+        </div>
+
+        <div class="menu-filters" id="menuFilters"></div>
+
+        <div class="menu-grid" id="menuGrid"></div>
+
+        <p class="menu-note">
+            Made with love. Served fresh. Prices are illustrative.
+        </p>
+    </section>
+
+
+    <!-- GALLERY -->
+    <section class="gallery-section section-padding" id="gallery">
+        <div class="gallery-heading">
+            <p class="section-tag">04 — THE BREWED EXPERIENCE</p>
+            <h2>A place to <em>stay awhile.</em></h2>
+            <p>
+                Warm corners, beautiful pours and little moments
+                worth remembering.
+            </p>
+        </div>
+
+        <div class="gallery-grid">
+            <div class="gallery-item gallery-tall">
+                <img
+                    src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1000&q=85"
+                    alt="Freshly poured coffee"
+                    loading="lazy"
+                >
+                <span>THE PERFECT POUR</span>
+            </div>
+
+            <div class="gallery-item">
+                <img
+                    src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=900&q=85"
+                    alt="Cozy coffee shop atmosphere"
+                    loading="lazy"
+                >
+                <span>YOUR LITTLE ESCAPE</span>
+            </div>
+
+            <div class="gallery-item">
+                <img
+                    src="https://images.unsplash.com/photo-1559305616-3f99cd43e353?auto=format&fit=crop&w=900&q=85"
+                    alt="Coffee and café details"
+                    loading="lazy"
+                >
+                <span>MADE FOR MOMENTS</span>
+            </div>
+
+            <div class="gallery-item">
+                <img
+                    src="https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=900&q=85"
+                    alt="Coffee served on a table"
+                    loading="lazy"
+                >
+                <span>SLOW DOWN. SIP UP.</span>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- VISIT US -->
+    <section class="brew-visit" id="visit">
+
+        <div class="brew-visit-top">
+
+            <div class="brew-visit-intro">
+                <p class="section-tag">05 — COME FIND US</p>
+
+                <h2>Visit Us.<br>Find your table<br>at BREWED.</h2>
+
+                <p>
+                    Step in for specialty coffee, freshly baked pastries
+                    and a space that stays with you long after the last sip.
+                </p>
+
+                <a
+                    href="https://www.google.com/maps/search/?api=1&query=coffee+shops+Chennai"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="brew-map-button"
+                >
+                    Open map <span>↗</span>
+                </a>
+            </div>
+
+
+            <!-- ILLUSTRATED MAP -->
+            <div class="brew-map">
+                <svg viewBox="0 0 800 390" role="img" aria-label="Illustrated map showing BREWED coffee shop">
+
+                    <rect width="800" height="390" fill="#eee4d2"/>
+
+                    <!-- Map blocks -->
+                    <g fill="#e4d7c1">
+                        <path d="M0 0H170L135 100H0Z"/>
+                        <path d="M230 0H400L365 105H195Z"/>
+                        <path d="M490 0H800V85H520Z"/>
+                        <path d="M0 170H150L120 300H0Z"/>
+                        <path d="M220 150H390L360 280H185Z"/>
+                        <path d="M460 150H650L620 280H430Z"/>
+                        <path d="M680 140H800V300H650Z"/>
+                        <path d="M30 330H200L180 390H0Z"/>
+                        <path d="M270 320H470L450 390H240Z"/>
+                        <path d="M550 320H800V390H520Z"/>
+                    </g>
+
+                    <!-- Parks -->
+                    <g fill="#cbd2b5">
+                        <rect x="35" y="30" width="75" height="55" rx="12"/>
+                        <rect x="580" y="185" width="75" height="65" rx="12"/>
+                        <rect x="300" y="315" width="85" height="45" rx="12"/>
+                    </g>
+
+                    <!-- Roads -->
+                    <g fill="none" stroke="#fffaf0" stroke-width="19" stroke-linecap="round">
+                        <path d="M-30 125L830 205"/>
+                        <path d="M170 -20L110 420"/>
+                        <path d="M390 -20L335 420"/>
+                        <path d="M630 -20L690 420"/>
+                        <path d="M-20 290L820 80"/>
+                        <path d="M-20 365L820 255"/>
+                    </g>
+
+                    <!-- Road outlines -->
+                    <g fill="none" stroke="#d7c7af" stroke-width="1.5">
+                        <path d="M-30 125L830 205"/>
+                        <path d="M170 -20L110 420"/>
+                        <path d="M390 -20L335 420"/>
+                        <path d="M630 -20L690 420"/>
+                        <path d="M-20 290L820 80"/>
+                        <path d="M-20 365L820 255"/>
+                    </g>
+
+                    <!-- Street names -->
+                    <g fill="#8e806f" font-family="Arial, sans-serif" font-size="13">
+                        <text x="40" y="112" transform="rotate(6 40 112)">COFFEE STREET</text>
+                        <text x="220" y="45" transform="rotate(90 220 45)">ROASTERS AVENUE</text>
+                        <text x="455" y="110" transform="rotate(-14 455 110)">CARAMEL ROAD</text>
+                        <text x="490" y="350" transform="rotate(-14 490 350)">LATTE LANE</text>
+                        <text x="45" y="330" transform="rotate(-14 45 330)">ESPRESSO STREET</text>
+                        <text x="700" y="180" transform="rotate(6 700 180)">MOCHA AVENUE</text>
+                    </g>
+
+                    <!-- Nearby places -->
+                    <g font-family="Arial, sans-serif" font-size="13" fill="#766653">
+                        <text x="45" y="65">Green Park</text>
+                        <text x="555" y="165">City Garden</text>
+                        <text x="295" y="300">The Market</text>
+                        <text x="685" y="55">Old Town</text>
+                    </g>
+
+                    <!-- Location pin -->
+                    <circle cx="420" cy="190" r="31" fill="#6b3025" opacity=".15"/>
+
+                    <path
+                        d="M420 145C398 145 384 162 384 183C384 211 420 246 420 246S456 211 456 183C456 162 442 145 420 145Z"
+                        fill="#6b3025"
+                    />
+
+                    <circle cx="420" cy="182" r="12" fill="#f3eadc"/>
+
+                    <!-- Map label -->
+                    <rect x="455" y="174" width="130" height="42" rx="8" fill="#fffaf0"/>
+
+                    <text x="470" y="191" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#48291e">
+                        BREWED
+                    </text>
+
+                    <text x="470" y="205" font-family="Arial, sans-serif" font-size="9" fill="#8e715c">
+                        YOUR COFFEE SPOT
+                    </text>
+
+                </svg>
+            </div>
+        </div>
+
+
+        <!-- VISIT DETAILS -->
+        <div class="brew-visit-details">
+
+            <div class="brew-detail">
+                <h3>Address</h3>
+                <p>Chennai,<br>Tamil Nadu, India</p>
+            </div>
+
+            <div class="brew-detail">
+                <h3>Contact</h3>
+                <p>+91 98765 43210<br>hello@brewed.cafe</p>
+            </div>
+
+            <div class="brew-detail">
+                <h3>Opening Hours</h3>
+                <p>Mon – Fri: 08:00 – 21:00<br>Sat – Sun: 09:00 – 22:00</p>
+            </div>
+
+            <div class="brew-detail">
+                <h3>Social Media</h3>
+
+                <div class="brew-socials">
+                    <a href="#" aria-label="Instagram">◎</a>
+                    <a href="#" aria-label="TikTok">♪</a>
+                    <a href="#" aria-label="Facebook">f</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div>
+                <a href="#home" class="footer-logo">BREWED<span>.</span></a>
+                <p>Good coffee. Good company. Good moments.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#story">Our Story</a>
+                <a href="#menu">Menu</a>
+                <a href="#visit">Visit Us</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 BREWED. ALL RIGHTS RESERVED.</span>
+            <span>MADE WITH LOVE & COFFEE.</span>
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
